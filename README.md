@@ -6,6 +6,7 @@ de UX pedido na 3ª avaliação; o código da aplicação está no repositório 
 desenvolvimento.
 
 - **Aplicação:** https://github.com/martin-alexandre-707/bloome-catalogo
+- **Site publicado:** https://bloome-ztzp.onrender.com/
 - **Equipe:** Victor Xavier · Martin Alexandre · Anthonio Fon
 
 ## Como ler
