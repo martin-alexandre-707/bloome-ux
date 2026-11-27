@@ -56,7 +56,7 @@ Não há variante B implementada ainda. O teste exige **duas versões** compará
 - **Participantes:** 5–8 pessoas que nunca viram o site.
 - **Procedimento:** mostrar a home por 5 segundos, esconder e perguntar.
 - **Perguntas:** (1) O que este site vende? (2) Que peças você lembra de ter visto? (3) Onde você clicaria para comprar? (4) É um site de loja ou de outra coisa?
-- **Critério:** ≥80% acertam "acessórios artesanais / joias" e apontam "Ver/Comprar" como caminho.
+- **Critério:** ≥80% acertam "acessórios artesanais" e apontam "Ver/Comprar" como caminho.
 - **Registro:** tempo cronometrado, respostas transcritas, prints da tela exibida.
 
 ### 1.4 Gravação/vídeo ou prints do teste — **A EXECUTAR**
