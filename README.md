@@ -7,7 +7,7 @@ desenvolvimento.
 
 - **Aplicação:** https://github.com/martin-alexandre-707/bloome-catalogo
 - **Site publicado:** https://bloome-ztzp.onrender.com/
-- **Equipe:** Victor Xavier · Martin Alexandre · Anthonio Fon
+- **Equipe:** Anthonio Fon · Martin Alexandre · Victor Xavier
 
 ## Como ler
 

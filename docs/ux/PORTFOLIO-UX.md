@@ -1,7 +1,7 @@
 # Portfólio de UX — Bloome
 
 A história única do projeto: o problema, para quem, o que decidimos, o que foi testado com evidência, o que mudou e o que fica para a próxima fase.
-Data: 2026-11-27 · Equipe Bloome (Victor Xavier · Martin Alexandre · Anthonio Fon).
+Data: 2026-11-27 · Equipe Bloome (Anthonio Fon · Martin Alexandre · Victor Xavier).
 
 ---
 
